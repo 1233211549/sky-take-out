@@ -17,4 +17,4 @@ sky:
     port: 6379
   wechat:
     secret: 6195d6f32b781dc5f308e577ab7d7e65
-    appid: wx8cca96b119130499
+#    appid: wx8cca96b119130499
