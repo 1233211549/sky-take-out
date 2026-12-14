@@ -12,7 +12,6 @@ sky:
     access-key-secret: rhhMfXmmy4MZ1r8RiXIhDO41IWf
     bucket-name: sky-take-out-real
 #    配置阿里云AccessKey
-    access-key-id: LTAI5t9fsdi2JYJUSocWfEod
   redis:
     host: localhost
     database: 0
