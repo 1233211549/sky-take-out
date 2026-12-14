@@ -6,3 +6,15 @@ sky:
     database: sky_take_out
     username: root
     password: root
+  alioss:
+    endpoint: oss-cn-hangzhou.aliyuncs.com
+#    配置access-key-secret
+    bucket-name: sky-take-out-real
+#    配置阿里云AccessKey
+  redis:
+    host: localhost
+    database: 0
+    port: 6379
+  wechat:
+    secret: 6195d6f32b781dc5f308e577ab7d7e65
+    appid: wx8cca96b119130499

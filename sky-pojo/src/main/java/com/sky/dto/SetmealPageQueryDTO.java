@@ -7,11 +7,11 @@ import java.io.Serializable;
 @Data
 public class SetmealPageQueryDTO implements Serializable {
 
-    private int page;
+    private int page;//当前页码
 
-    private int pageSize;
+    private int pageSize;//总页码数
 
-    private String name;
+    private String name;//套餐名称
 
     //分类id
     private Integer categoryId;
