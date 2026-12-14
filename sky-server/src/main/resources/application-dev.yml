@@ -9,7 +9,6 @@ sky:
   alioss:
     endpoint: oss-cn-hangzhou.aliyuncs.com
 #    配置access-key-secret
-    access-key-secret: rhhMfXmmy4MZ1r8RiXIhDO41IWf
     bucket-name: sky-take-out-real
 #    配置阿里云AccessKey
   redis:
